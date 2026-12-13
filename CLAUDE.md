@@ -17,7 +17,7 @@ Fuerza Asturiana es un partido FICTICIO del juego online Civoria. Líder: Pichu.
 3. Rota los temas: propuesta (vivienda / mundo rural / tradiciones), equipo y gestión municipal, cultura y fiestas asturianas.
 
 ## Reglas
-- Cada imagen lleva el pie «Partido ficticio del juego Civoria» y cada texto va en asturiano (con un resumen en castellano debajo) y termina con «🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.» y #FuerzaAsturiana #Civoria. Las imágenes van en asturiano. Las publicaciones sin el logo grande llevan el logo corto (mapa + FA) de `scripts/plantillas.py`.
+- Cada imagen lleva el pie «Partido ficticio del juego Civoria» y cada texto va en asturiano (con un resumen en castellano debajo) y termina con «🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.» y #FuerzaAsturiana #Civoria. Las imágenes y las historias van en asturiano con el castellano debajo (texto secundario, más pequeño o en otro color) en cada titular y texto. Las publicaciones sin el logo grande llevan el logo corto (mapa + FA) de `scripts/plantillas.py`.
 - No inventes hechos del juego (elecciones, leyes, cifras). Solo usa datos que Mateo haya dado (ver `datos.md` si existe).
 - Nada de partidos, políticos ni símbolos reales; sin ataques a otros jugadores.
 - Nunca escribas el token en el repositorio.
