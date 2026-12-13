@@ -112,5 +112,29 @@
     "review": "aprobado",
     "scheduled_at": "2026-12-13T20:08:00Z",
     "story_id": "18119459492137757"
+  },
+  {
+    "id": "historia_res_1312_castrillon",
+    "type": "story",
+    "story_image": "images/historia_res_1312_castrillon.jpg",
+    "published": null,
+    "review": "aprobado",
+    "scheduled_at": "2026-12-13T20:25:00Z"
+  },
+  {
+    "id": "historia_res_1312_taramundi",
+    "type": "story",
+    "story_image": "images/historia_res_1312_taramundi.jpg",
+    "published": null,
+    "review": "aprobado",
+    "scheduled_at": "2026-12-13T20:40:00Z"
+  },
+  {
+    "id": "historia_gracies_1312",
+    "type": "story",
+    "story_image": "images/historia_gracies_1312.jpg",
+    "published": null,
+    "review": "aprobado",
+    "scheduled_at": "2026-12-13T21:00:00Z"
   }
 ]
