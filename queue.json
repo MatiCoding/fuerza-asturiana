@@ -87,9 +87,10 @@
     "id": "historia_afiliate_1312",
     "type": "story",
     "story_image": "images/historia_afiliate_1312.jpg",
-    "published": null,
+    "published": "2026-12-13T13:10:20Z",
     "review": "aprobado",
-    "scheduled_at": "2026-12-13T13:10:00Z"
+    "scheduled_at": "2026-12-13T13:10:00Z",
+    "story_id": "18233055490338381"
   },
   {
     "id": "post_afiliate_1312",
