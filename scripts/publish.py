@@ -23,31 +23,45 @@ def call(method, path, params):
     except urllib.error.HTTPError as e:
         sys.exit(f"Error de la API ({e.code}): {e.read().decode()}")
 
+def raw(path):
+    return f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{path}"
+
+def publish_media(uid, image_url, caption=None, story=False):
+    params = {"image_url": image_url}
+    if story: params["media_type"] = "STORIES"
+    else: params["caption"] = caption
+    cid = call("POST", f"{uid}/media", params)["id"]
+    for _ in range(30):
+        st = call("GET", cid, {"fields": "status_code"}).get("status_code")
+        if st == "FINISHED": break
+        if st in ("ERROR", "EXPIRED"): sys.exit(f"Contenedor en estado {st}")
+        time.sleep(3)
+    mid = call("POST", f"{uid}/media_publish", {"creation_id": cid})["id"]
+    link = call("GET", mid, {"fields": "permalink"}).get("permalink")
+    return mid, link
+
 def main():
     dry = "--dry-run" in sys.argv
     uid = os.environ["INSTAGRAM_USER_ID"]
     if "--check" in sys.argv:
-        print(call("GET", uid, {"fields": "id,username"}))
-        return
+        print(call("GET", uid, {"fields": "id,username"})); return
     q = json.load(open(QUEUE, encoding="utf-8"))
-    post = next((p for p in q if not p.get("published") and p.get("review") == "aprobado"), None)
-    if not post:
+    pend = [p for p in q if not p.get("published") and p.get("review") == "aprobado"]
+    if not pend:
         print("No hay posts aprobados pendientes en queue.json"); return
-    image_url = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{post['image']}"
-    print("Publicando:", post["id"], image_url)
-    if dry: print(post["caption"]); return
-    c = call("POST", f"{uid}/media", {"image_url": image_url, "caption": post["caption"]})
-    cid = c["id"]
-    for _ in range(20):
-        s = call("GET", cid, {"fields": "status_code"}).get("status_code")
-        if s == "FINISHED": break
-        if s in ("ERROR", "EXPIRED"): sys.exit(f"Contenedor en estado {s}")
-        time.sleep(3)
-    r = call("POST", f"{uid}/media_publish", {"creation_id": cid})
-    post["published"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    post["media_id"] = r["id"]
-    json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print("Publicado, media id:", r["id"])
+    if "--all" not in sys.argv: pend = pend[:1]
+    for post in pend:
+        print("Publicando:", post["id"])
+        if dry: continue
+        mid, link = publish_media(uid, raw(post["image"]), post["caption"])
+        post["published"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        post["media_id"], post["permalink"] = mid, link
+        print("  post:", link)
+        if post.get("story_image"):
+            sid, _ = publish_media(uid, raw(post["story_image"]), story=True)
+            post["story_id"] = sid; print("  historia publicada:", sid)
+        json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        time.sleep(5)
 
 if __name__ == "__main__":
     main()

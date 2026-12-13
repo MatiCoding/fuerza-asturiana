@@ -106,3 +106,19 @@ def cifres():
 
 if __name__=='__main__':
     presentacion(); pilares(); equipo(); lema(); cifres()
+
+def historia(post_jpg, out_name):
+    """Historia 1080x1920 que anuncia una publicación nueva (pon la imaxe del post nel mediu)."""
+    S=Image.new('RGB',(1080,1920),BLUE); d=ImageDraw.Draw(S)
+    m=MARK_WHITE.resize((200,int(MARK_WHITE.height*200/MARK_WHITE.width)),Image.LANCZOS)
+    box=Image.new('RGBA',(240,m.height+40),(0,0,0,0)); ImageDraw.Draw(box).rounded_rectangle([0,0,239,box.height-1],radius=24,fill=CREAM)
+    mb=MARK_BLUE.resize(m.size,Image.LANCZOS); box.paste(mb,(20,20),mb); S.paste(box,((1080-240)//2,110),box)
+    y0=110+box.height+50
+    for t,fo,c in [('PUBLICACIÓN NUEVA',f('s',40),GOLD),('Nueva publicación',f('r',32),(210,220,245))]:
+        w=d.textlength(t,font=fo); d.text(((1080-w)/2,y0),t,font=fo,fill=c); y0+=60
+    p=Image.open(post_jpg).convert('RGB'); pw=820; p=p.resize((pw,int(p.height*pw/p.width)),Image.LANCZOS)
+    py=y0+40; d.rounded_rectangle([(1080-pw)//2-12,py-12,(1080+pw)//2+12,py+p.height+12],radius=28,fill=GOLD)
+    S.paste(p,((1080-pw)//2,py))
+    t='Mírala nel perfil · @fa_civoria'; fo=f('b',40); w=d.textlength(t,font=fo); d.text(((1080-w)/2,py+p.height+60),t,font=fo,fill=WHITE)
+    t=FOOT; fo=f('r',26); w=d.textlength(t,font=fo); d.text(((1080-w)/2,1920-90),t,font=fo,fill=(200,210,235))
+    S.save(OUT+out_name+'.jpg',quality=95)
