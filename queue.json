@@ -126,9 +126,10 @@
     "id": "historia_res_1312_taramundi",
     "type": "story",
     "story_image": "images/historia_res_1312_taramundi.jpg",
-    "published": null,
+    "published": "2026-12-13T20:40:56Z",
     "review": "aprobado",
-    "scheduled_at": "2026-12-13T20:40:00Z"
+    "scheduled_at": "2026-12-13T20:40:00Z",
+    "story_id": "18115734560132762"
   },
   {
     "id": "historia_gracies_1312",
