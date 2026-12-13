@@ -108,8 +108,9 @@
     "id": "historia_res_1312_regueres",
     "type": "story",
     "story_image": "images/historia_res_1312_regueres.jpg",
-    "published": null,
+    "published": "2026-12-13T20:08:26Z",
     "review": "aprobado",
-    "scheduled_at": "2026-12-13T20:08:00Z"
+    "scheduled_at": "2026-12-13T20:08:00Z",
+    "story_id": "18119459492137757"
   }
 ]
