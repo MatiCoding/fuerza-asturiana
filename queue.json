@@ -135,9 +135,10 @@
     "id": "historia_gracies_1312",
     "type": "story",
     "story_image": "images/historia_gracies_1312.jpg",
-    "published": null,
+    "published": "2026-12-13T21:00:36Z",
     "review": "aprobado",
-    "scheduled_at": "2026-12-13T21:00:00Z"
+    "scheduled_at": "2026-12-13T21:00:00Z",
+    "story_id": "17947898595373323"
   },
   {
     "id": "carrusel_resultados_1312",
