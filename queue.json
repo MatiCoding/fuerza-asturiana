@@ -117,9 +117,10 @@
     "id": "historia_res_1312_castrillon",
     "type": "story",
     "story_image": "images/historia_res_1312_castrillon.jpg",
-    "published": null,
+    "published": "2026-12-13T20:25:49Z",
     "review": "aprobado",
-    "scheduled_at": "2026-12-13T20:25:00Z"
+    "scheduled_at": "2026-12-13T20:25:00Z",
+    "story_id": "18141570364785657"
   },
   {
     "id": "historia_res_1312_taramundi",
