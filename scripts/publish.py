@@ -40,6 +40,23 @@ def publish_media(uid, image_url, caption=None, story=False):
     link = call("GET", mid, {"fields": "permalink"}).get("permalink")
     return mid, link
 
+def wait(cid):
+    for _ in range(30):
+        st = call("GET", cid, {"fields": "status_code"}).get("status_code")
+        if st == "FINISHED": return
+        if st in ("ERROR", "EXPIRED"): sys.exit(f"Contenedor en estado {st}")
+        time.sleep(3)
+
+def publish_carousel(uid, urls, caption):
+    kids = []
+    for u in urls:
+        c = call("POST", f"{uid}/media", {"image_url": u, "is_carousel_item": "true"})["id"]
+        wait(c); kids.append(c)
+    cid = call("POST", f"{uid}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption})["id"]
+    wait(cid)
+    mid = call("POST", f"{uid}/media_publish", {"creation_id": cid})["id"]
+    return mid, call("GET", mid, {"fields": "permalink"}).get("permalink")
+
 def main():
     dry = "--dry-run" in sys.argv
     uid = os.environ["INSTAGRAM_USER_ID"]
@@ -53,7 +70,10 @@ def main():
     for post in pend:
         print("Publicando:", post["id"])
         if dry: continue
-        mid, link = publish_media(uid, raw(post["image"]), post["caption"])
+        if post.get("type") == "carousel":
+            mid, link = publish_carousel(uid, [raw(i) for i in post["images"]], post["caption"])
+        else:
+            mid, link = publish_media(uid, raw(post["image"]), post["caption"])
         post["published"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
         post["media_id"], post["permalink"] = mid, link
         print("  post:", link)
