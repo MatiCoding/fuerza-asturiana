@@ -162,45 +162,45 @@
     "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
   },
   {
-    "id": "fondos_20261217_1_picos",
+    "id": "fondos_20261217_1",
     "type": "story",
-    "story_image": "images/fondos_20261217_1_picos.jpg",
+    "story_image": "images/fondos_20261217_1.jpg",
     "published": null,
     "review": "pendiente",
     "hora_prevista": "2026-12-17T11:01:00Z",
     "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
   },
   {
-    "id": "fondos_20261217_2_horru",
+    "id": "fondos_20261217_2",
     "type": "story",
-    "story_image": "images/fondos_20261217_2_horru.jpg",
+    "story_image": "images/fondos_20261217_2.jpg",
     "published": null,
     "review": "pendiente",
     "hora_prevista": "2026-12-17T11:02:00Z",
     "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
   },
   {
-    "id": "fondos_20261217_3_mapa",
+    "id": "fondos_20261217_3",
     "type": "story",
-    "story_image": "images/fondos_20261217_3_mapa.jpg",
+    "story_image": "images/fondos_20261217_3.jpg",
     "published": null,
     "review": "pendiente",
     "hora_prevista": "2026-12-17T11:03:00Z",
     "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
   },
   {
-    "id": "fondos_20261217_4_lema",
+    "id": "fondos_20261217_4",
     "type": "story",
-    "story_image": "images/fondos_20261217_4_lema.jpg",
+    "story_image": "images/fondos_20261217_4.jpg",
     "published": null,
     "review": "pendiente",
     "hora_prevista": "2026-12-17T11:04:00Z",
     "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
   },
   {
-    "id": "fondos_20261217_5_mar",
+    "id": "fondos_20261217_5",
     "type": "story",
-    "story_image": "images/fondos_20261217_5_mar.jpg",
+    "story_image": "images/fondos_20261217_5.jpg",
     "published": null,
     "review": "pendiente",
     "hora_prevista": "2026-12-17T11:05:00Z",
