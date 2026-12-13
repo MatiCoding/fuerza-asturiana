@@ -5,7 +5,10 @@ LIGHT=(190,205,240); FOOT2='Partíu ficticiu del xuegu Civoria · Partido fictic
 GREY=(120,135,175)
 # conceyu: (nome ast, nome cast, [(partíu, %, escaños, ye FA)], total, mayoría, participación)
 REGUERES=('Les Regueres','Las Regueras',[('Fuerza Asturiana',49.8,5,True),('Unión Vecinal',22.1,2,False),
-  ('Progreso Comarcal',17.9,2,False),('Horizonte Verde',5.8,0,False),('Renovación Municipal',4.4,0,False)],9,5,61)
+  ('Progreso Comarcal',17.9,2,False),('Horizonte Verde',5.8,0,False),('Renovación Municipal',4.4,0,False)],9,5,61,
+  ('¡Mayoría','absoluta!','¡Mayoría absoluta!'))
+CASTRILLON=('Castrillón','Castrillón',[('Fuerza Asturiana',29.8,7,True),('Unión Vecinal',15.9,4,False),('Cuida España',14.2,3,False)],21,11,62,
+  ('¡Ganamos les','eleiciones!','¡Ganamos las elecciones! · 1.ª fuerza'))
 
 def hemiciclo(d,cx,cy,r,seats,fa,dot):
     """Semicírculu d'escaños: FA en doráu, el restu en gris."""
@@ -16,15 +19,16 @@ def hemiciclo(d,cx,cy,r,seats,fa,dot):
         d.ellipse([x-dot,y-dot,x+dot,y+dot],fill=GOLD if isfa else GREY)
 
 def diapositiva(c,nome):
-    ast,cas,parts,tot,may,part=c
+    ast,cas,parts,tot,may,part,tit=c
     im,d=canvas(BLUE); d.rectangle([0,0,W,14],fill=GOLD); put_mark(im,True,120)
     d.text((80,90),'ELECCIONES MUNICIPALES · '+ast.upper(),font=f('s',30),fill=GOLD)
-    d.text((80,140),'¡Mayoría',font=f('b',100),fill=WHITE)
-    d.text((80,250),'absoluta!',font=f('b',100),fill=GOLD)
-    d.text((80,370),'¡Mayoría absoluta! · '+cas,font=f('r',34),fill=LIGHT)
+    fs=100 if len(tit[0])<10 else 88
+    d.text((80,140),tit[0],font=f('b',fs),fill=WHITE)
+    d.text((80,250),tit[1],font=f('b',fs),fill=GOLD)
+    d.text((80,370),tit[2]+' · '+cas,font=f('r',34),fill=LIGHT)
     fa=[p for p in parts if p[3]][0]
     seats=[True]*fa[2]+[False]*(tot-fa[2])
-    hemiciclo(d,W//2,820,300,seats,fa,42)
+    hemiciclo(d,W//2,820,300,seats,fa,42 if tot<12 else 19)
     d.text((W//2,740),f'{fa[2]}/{tot}',font=f('b',130),fill=WHITE,anchor='mm')
     d.text((W//2,830),'conceyales · concejales',font=f('s',30),fill=LIGHT,anchor='mm')
     y=900
@@ -41,7 +45,7 @@ def diapositiva(c,nome):
     save(im,nome)
 
 def historia_conceyu(c,nome):
-    ast,cas,parts,tot,may,part=c
+    ast,cas,parts,tot,may,part,tit=c
     fa=[p for p in parts if p[3]][0]
     S=Image.new('RGB',(1080,1920),BLUE); d=ImageDraw.Draw(S); d.rectangle([0,0,1080,16],fill=GOLD)
     mw=170; m=MARK_BLUE.resize((mw,int(MARK_BLUE.height*mw/MARK_BLUE.width)),Image.LANCZOS)
@@ -51,17 +55,19 @@ def historia_conceyu(c,nome):
     def c_(t,fo,col):
         nonlocal y; d.text((540,y),t,font=fo,fill=col,anchor='ma')
     c_(ast.upper(),f('b',64),WHITE); y+=80; c_(cas,f('r',36),LIGHT); y+=110
-    c_('¡MAYORÍA',f('b',120),GOLD); y+=135; c_('ABSOLUTA!',f('b',120),GOLD); y+=150
-    c_('¡Mayoría absoluta!',f('r',40),LIGHT); y+=110
-    seats=[True]*fa[2]+[False]*(tot-fa[2]); hemiciclo(d,540,y+330,330,seats,fa,46)
+    fs=120 if len(tit[0])<10 else 100
+    c_(tit[0].upper(),f('b',fs),GOLD); y+=fs+15; c_(tit[1].upper(),f('b',fs),GOLD); y+=fs+30
+    c_(tit[2].split(' · ')[0],f('r',40),LIGHT); y+=110
+    seats=[True]*fa[2]+[False]*(tot-fa[2]); hemiciclo(d,540,y+330,330,seats,fa,46 if tot<12 else 21)
     d.text((540,y+230),f'{fa[2]}/{tot}',font=f('b',150),fill=WHITE,anchor='mm')
     d.text((540,y+330),'conceyales · concejales',font=f('s',32),fill=LIGHT,anchor='mm'); y+=420
     c_(f'{fa[1]:.1f} % de los votos'.replace('.',','),f('b',56),WHITE); y+=70
     c_(f'{fa[1]:.1f} % de los votos'.replace('.',','),f('r',32),LIGHT); y+=100
-    c_('¡Gracies, Les Regueres!',f('b',52),GOLD); y+=65; c_('¡Gracias, Las Regueras!',f('r',34),LIGHT)
+    c_(f'¡Gracies, {ast}!',f('b',52),GOLD); y+=65; c_(f'¡Gracias, {cas}!',f('r',34),LIGHT)
     d.text((540,1920-150),'@civoria.es · Too por Asturies, too pola xente',font=f('s',28),fill=WHITE,anchor='ma')
     d.text((540,1920-100),FOOT2,font=f('r',24),fill=(170,185,225),anchor='ma')
     S.save(OUT+nome+'.jpg',quality=95)
 
 if __name__=='__main__':
     diapositiva(REGUERES,'res_1312_regueres'); historia_conceyu(REGUERES,'historia_res_1312_regueres')
+    diapositiva(CASTRILLON,'res_1312_castrillon'); historia_conceyu(CASTRILLON,'historia_res_1312_castrillon')
