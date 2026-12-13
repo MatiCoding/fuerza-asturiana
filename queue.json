@@ -136,5 +136,20 @@
     "published": null,
     "review": "aprobado",
     "scheduled_at": "2026-12-13T21:00:00Z"
+  },
+  {
+    "id": "carrusel_resultados_1312",
+    "type": "carousel",
+    "images": [
+      "images/res_1312_mapa.jpg",
+      "images/res_1312_castrillon.jpg",
+      "images/res_1312_regueres.jpg",
+      "images/res_1312_taramundi.jpg"
+    ],
+    "caption": "3 alcaldíes pa Fuerza Asturiana 💙💛\n\n🏛️ Castrillón: primer fuerza, 7 de 21 conceyales.\n🏛️ Les Regueres: mayoría absoluta, 5 de 9.\n🏛️ Taramundi: alcaldía, 3 de 7.\n\nGracies a toos los que confiastis en nós. Esto namás qu'entamó: afíliate en @civoria.es y primi «Unirse al partido».\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\n3 alcaldías para Fuerza Asturiana 💙💛\n\n🏛️ Castrillón: primera fuerza, 7 de 21 concejales.\n🏛️ Las Regueras: mayoría absoluta, 5 de 9.\n🏛️ Taramundi: alcaldía, 3 de 7.\n\nGracias a todos los que confiasteis en nosotros. Esto no ha hecho más que empezar: afíliate en @civoria.es y pulsa «Unirse al partido».\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies",
+    "story_image": "images/historia_res_1312_mapa.jpg",
+    "published": null,
+    "review": "aprobado",
+    "scheduled_at": "2026-12-13T21:10:00Z"
   }
 ]
