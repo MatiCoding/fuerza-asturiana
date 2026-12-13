@@ -151,5 +151,59 @@
     "published": null,
     "review": "aprobado",
     "scheduled_at": "2026-12-13T21:10:00Z"
+  },
+  {
+    "id": "fondos_20261217_0_portada",
+    "type": "story",
+    "story_image": "images/fondos_20261217_0_portada.jpg",
+    "published": null,
+    "review": "pendiente",
+    "hora_prevista": "2026-12-17T11:00:00Z",
+    "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
+  },
+  {
+    "id": "fondos_20261217_1_picos",
+    "type": "story",
+    "story_image": "images/fondos_20261217_1_picos.jpg",
+    "published": null,
+    "review": "pendiente",
+    "hora_prevista": "2026-12-17T11:01:00Z",
+    "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
+  },
+  {
+    "id": "fondos_20261217_2_horru",
+    "type": "story",
+    "story_image": "images/fondos_20261217_2_horru.jpg",
+    "published": null,
+    "review": "pendiente",
+    "hora_prevista": "2026-12-17T11:02:00Z",
+    "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
+  },
+  {
+    "id": "fondos_20261217_3_mapa",
+    "type": "story",
+    "story_image": "images/fondos_20261217_3_mapa.jpg",
+    "published": null,
+    "review": "pendiente",
+    "hora_prevista": "2026-12-17T11:03:00Z",
+    "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
+  },
+  {
+    "id": "fondos_20261217_4_lema",
+    "type": "story",
+    "story_image": "images/fondos_20261217_4_lema.jpg",
+    "published": null,
+    "review": "pendiente",
+    "hora_prevista": "2026-12-17T11:04:00Z",
+    "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
+  },
+  {
+    "id": "fondos_20261217_5_mar",
+    "type": "story",
+    "story_image": "images/fondos_20261217_5_mar.jpg",
+    "published": null,
+    "review": "pendiente",
+    "hora_prevista": "2026-12-17T11:05:00Z",
+    "nota": "Xueves de fondos de pantalla (12:00 Madrid, en orden). Al aprobar: scheduled_at = hora_prevista"
   }
 ]

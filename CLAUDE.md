@@ -22,12 +22,13 @@ Fuerza Asturiana es un partido FICTICIO del juego online Civoria. Líder: Pichu.
 - Pleno (mié) e investidura (lun): post o historia si FA tiene algo que contar.
 - Sábado: debate (historias) y, desde las 23:59, campaña: una historia por concejo con las propuestas de FA.
 - Domingo 21:00: resultados y concejos donde FA pelea (post o carrusel + historia).
+- Jueves 12:00: sección fija «Xueves de fondos de pantalla / Jueves de fondos de pantalla»: 1 historia portada (fondo llamativo) + 5 historias 1080x1920 pensadas como fondo de pantalla de móvil (paisajes y símbolos de Asturias, concejos donde gobernamos, o del partido). Azul oscuro FA, ilustraciones SVG propias, nunca fotos con derechos. Se publican en orden de 12:00 a 12:05 (11:00-11:05 UTC en invierno). Zona de arriba despejada para el reloj; títulos y pie abajo. Generador: `node scripts/jueves_fondos.js AAAAMMDD` (cambia escenas cada semana; rotar Taramundi, Les Regueres, Castrillón).
 - Días sin datos: contenido de partido (propuestas, cultura asturiana, llamada a afiliarse).
 - Objetivo: llamar la atención y conseguir afiliados. Gráficos vistosos (iconos y formas SVG/vectoriales, colores de la marca, cifras grandes). Llamadas a afiliarse a menudo: afiliarse se hace dentro del juego Civoria pulsando «Unirse al partido» en Fuerza Asturiana. En esas llamadas pon solo que la gente se afilie y lo que defendemos (vivienda, mundu rural, tradiciones), nada de escribir por privado ni otros pasos.
 - Menciona a @civoria.es (cuenta oficial del juego) en algunos textos y, en historias, escrito en la imagen.
 
 ## Horas (hora de España)
-- Posts: 13:45-14:30 o 20:30-21:30. Historias: 9:00, 14:00, 21:00-22:00. Resultados del domingo: 21:15. Arranque de campaña: sábado 23:59.
+- Posts: 13:45-14:30 o 20:30-21:30. Historias: 9:00, 14:00, 21:00-22:00; jueves de fondos a las 12:00. Resultados del domingo: 21:15. Arranque de campaña: sábado 23:59.
 - `scheduled_at` se guarda en UTC (España = UTC+1 en invierno, UTC+2 en verano).
 
 ## Reglas
