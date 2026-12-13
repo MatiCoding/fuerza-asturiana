@@ -15,7 +15,7 @@ Fuerza Asturiana es un partido FICTICIO del juego online Civoria. Líder: Pichu.
 - Cada día una tarea programada abre un hilo nuevo. En ese hilo Claude propone el lote del día (y si quiere, de días siguientes): posts, carruseles e historias, cada uno con su hora. Enseña las imágenes y los textos, y pide a Mateo los datos que falten (encuestas, propuestas por concejo, debate, resultados).
 - Mateo entra una vez al día, revisa y escribe "aprobado" (todo o por piezas). Solo entonces se marca `"review": "aprobado"` y `scheduled_at` en `queue.json`.
 - Para publicar a su hora, ese mismo hilo se programa un aviso (send_later) a cada `scheduled_at` y ejecuta `python3 scripts/publish.py --due`. Si la hora ya pasó al aprobar, publica al momento.
-- Tipos en `queue.json`: post (`image`), `"type": "carousel"` (`images`), `"type": "story"` (`image` 1080x1920). Un post puede llevar `story_image` para anunciarse en historias.
+- Tipos en `queue.json`: post (`image`), `"type": "carousel"` (`images`), `"type": "story"` (`story_image` 1080x1920). Un post puede llevar `story_image` para anunciarse en historias.
 
 ## Qué publicar según el día
 - Encuestas (mar, jue, sáb): historia con los datos que pase Mateo.
