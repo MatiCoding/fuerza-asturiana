@@ -11,10 +11,24 @@ Fuerza Asturiana es un partido FICTICIO del juego online Civoria. Líder: Pichu.
 - Hasta que Mateo diga lo contrario, NADA se publica sin que él lo haya visto y aprobado. Un post con `review` distinto de `aprobado` en `queue.json` no se publica.
 - huguet (Colunga) no forma parte del contenido: no lo menciones.
 
-## En cada ejecución
-1. Si hay un post sin `published` y con `"review": "aprobado"` en `queue.json`, publícalo con `python3 scripts/publish.py` y haz commit + push de `queue.json` a `main`.
-2. Si la cola está vacía, crea un post nuevo: imagen 1080x1350 JPG en `images/` (estilo de `scripts/plantillas.py`: Inter, azul #163FA0, oscuro #0C225C, oro #F5B800, crema #FAF7F0, logo en `brand/logo.png`) y texto en español. Añádelo a `queue.json`, haz commit + push a `main` (la imagen debe estar en GitHub antes de publicar) y publícalo.
-3. Rota los temas: propuesta (vivienda / mundo rural / tradiciones), equipo y gestión municipal, cultura y fiestas asturianas.
+## Cómo funciona (acordado con Mateo, 13 dic 2026)
+- Cada día una tarea programada abre un hilo nuevo. En ese hilo Claude propone el lote del día (y si quiere, de días siguientes): posts, carruseles e historias, cada uno con su hora. Enseña las imágenes y los textos, y pide a Mateo los datos que falten (encuestas, propuestas por concejo, debate, resultados).
+- Mateo entra una vez al día, revisa y escribe "aprobado" (todo o por piezas). Solo entonces se marca `"review": "aprobado"` y `scheduled_at` en `queue.json`.
+- Para publicar a su hora, ese mismo hilo se programa un aviso (send_later) a cada `scheduled_at` y ejecuta `python3 scripts/publish.py --due`. Si la hora ya pasó al aprobar, publica al momento.
+- Tipos en `queue.json`: post (`image`), `"type": "carousel"` (`images`), `"type": "story"` (`image` 1080x1920). Un post puede llevar `story_image` para anunciarse en historias.
+
+## Qué publicar según el día
+- Encuestas (mar, jue, sáb): historia con los datos que pase Mateo.
+- Pleno (mié) e investidura (lun): post o historia si FA tiene algo que contar.
+- Sábado: debate (historias) y, desde las 23:59, campaña: una historia por concejo con las propuestas de FA.
+- Domingo 21:00: resultados y concejos donde FA pelea (post o carrusel + historia).
+- Días sin datos: contenido de partido (propuestas, cultura asturiana, llamada a afiliarse).
+- Objetivo: llamar la atención y conseguir afiliados. Gráficos vistosos (iconos y formas SVG/vectoriales, colores de la marca, cifras grandes). Llamadas a afiliarse a menudo.
+- Menciona a @civoria.es (cuenta oficial del juego) en algunos textos y, en historias, escrito en la imagen.
+
+## Horas (hora de España)
+- Posts: 13:45-14:30 o 20:30-21:30. Historias: 9:00, 14:00, 21:00-22:00. Resultados del domingo: 21:15. Arranque de campaña: sábado 23:59.
+- `scheduled_at` se guarda en UTC (España = UTC+1 en invierno, UTC+2 en verano).
 
 ## Reglas
 - Cada imagen lleva el pie «Partido ficticio del juego Civoria» y cada texto va en asturiano (con un resumen en castellano debajo) y termina con «🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.» y #FuerzaAsturiana #Civoria. Las imágenes y las historias van en asturiano con el castellano debajo (texto secundario, más pequeño o en otro color) en cada titular y texto. Las publicaciones sin el logo grande llevan el logo corto (mapa + FA) de `scripts/plantillas.py`.

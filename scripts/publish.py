@@ -63,10 +63,18 @@ def main():
     if "--check" in sys.argv:
         print(call("GET", uid, {"fields": "id,username"})); return
     q = json.load(open(QUEUE, encoding="utf-8"))
+    now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     pend = [p for p in q if not p.get("published") and p.get("review") == "aprobado"]
+    if "--id" in sys.argv:
+        want = sys.argv[sys.argv.index("--id") + 1]
+        pend = [p for p in pend if p["id"] == want]
+    elif "--due" in sys.argv:
+        # scheduled_at en UTC, formato 2026-12-14T19:55:00Z
+        pend = [p for p in pend if p.get("scheduled_at") and p["scheduled_at"] <= now]
+    elif "--all" not in sys.argv:
+        pend = pend[:1]
     if not pend:
-        print("No hay posts aprobados pendientes en queue.json"); return
-    if "--all" not in sys.argv: pend = pend[:1]
+        print("Nada que publicar"); return
     for post in pend:
         print("Publicando:", post["id"])
         if dry: continue
@@ -83,7 +91,7 @@ def main():
         post["published"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
         post["media_id"], post["permalink"] = mid, link
         print("  post:", link)
-        if post.get("story_image"):
+        if post.get("story_image") and post.get("type") != "story":
             sid, _ = publish_media(uid, raw(post["story_image"]), story=True)
             post["story_id"] = sid; print("  historia publicada:", sid)
         json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
