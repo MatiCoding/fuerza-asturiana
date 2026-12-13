@@ -53,7 +53,7 @@ d.rectangle([0,0,W,14],fill=GOLD)
 center(d,90,'EL EQUIPO',f('s',34),BLUE)
 center(d,140,'Ya gobernamos en 3 concejos',f('b',58),DARK)
 rows=[('Pichu','Líder · Alcalde de Castrillón',True),('Nick Her','Alcalde de Las Regueras',True),('Andrés','Alcalde de Taramundi',True),
-      ('Sarri Azteca','Gobierno de Castrillón',False),('huguet','Colunga',False)]
+      ('Sarri Azteca','Gobierno de Castrillón',False)]
 y=280
 for n,r,a in rows:
     d.rounded_rectangle([80,y,W-80,y+150],radius=24,fill=BLUE if a else WHITE,outline=None if a else BLUE,width=3)
@@ -77,7 +77,7 @@ footer(d,True); im.save(OUT+'04_lema.png')
 im,d=canvas(BLUE)
 center(d,100,'PRIMERA SEMANA',f('s',34),GOLD)
 center(d,150,'Fuerza Asturiana en cifras',f('b',62),WHITE)
-stats=[('5','afiliados'),('3','alcaldías'),('1','en oposición'),('8 dic','fundación')]
+stats=[('4','afiliados'),('3','alcaldías'),('1','en oposición'),('8 dic','fundación')]
 for i,(v,l) in enumerate(stats):
     x=80+(i%2)*470; y=330+(i//2)*420
     d.rounded_rectangle([x,y,x+450,y+380],radius=28,fill=DARK)

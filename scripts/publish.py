@@ -30,9 +30,9 @@ def main():
         print(call("GET", uid, {"fields": "id,username"}))
         return
     q = json.load(open(QUEUE, encoding="utf-8"))
-    post = next((p for p in q if not p.get("published")), None)
+    post = next((p for p in q if not p.get("published") and p.get("review") == "aprobado"), None)
     if not post:
-        print("No hay posts pendientes en queue.json"); return
+        print("No hay posts aprobados pendientes en queue.json"); return
     image_url = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/{post['image']}"
     print("Publicando:", post["id"], image_url)
     if dry: print(post["caption"]); return
