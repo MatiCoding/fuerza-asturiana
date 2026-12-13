@@ -23,7 +23,7 @@ Fuerza Asturiana es un partido FICTICIO del juego online Civoria. Líder: Pichu.
 - Sábado: debate (historias) y, desde las 23:59, campaña: una historia por concejo con las propuestas de FA.
 - Domingo 21:00: resultados y concejos donde FA pelea (post o carrusel + historia).
 - Días sin datos: contenido de partido (propuestas, cultura asturiana, llamada a afiliarse).
-- Objetivo: llamar la atención y conseguir afiliados. Gráficos vistosos (iconos y formas SVG/vectoriales, colores de la marca, cifras grandes). Llamadas a afiliarse a menudo.
+- Objetivo: llamar la atención y conseguir afiliados. Gráficos vistosos (iconos y formas SVG/vectoriales, colores de la marca, cifras grandes). Llamadas a afiliarse a menudo: afiliarse se hace dentro del juego Civoria pulsando «Unirse al partido» en Fuerza Asturiana. En esas llamadas pon solo que la gente se afilie y lo que defendemos (vivienda, mundu rural, tradiciones), nada de escribir por privado ni otros pasos.
 - Menciona a @civoria.es (cuenta oficial del juego) en algunos textos y, en historias, escrito en la imagen.
 
 ## Horas (hora de España)
