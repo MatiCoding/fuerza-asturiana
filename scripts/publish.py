@@ -70,6 +70,12 @@ def main():
     for post in pend:
         print("Publicando:", post["id"])
         if dry: continue
+        if post.get("type") == "story":
+            sid, _ = publish_media(uid, raw(post["story_image"]), story=True)
+            post["published"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+            post["story_id"] = sid; print("  historia publicada:", sid)
+            json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            continue
         if post.get("type") == "carousel":
             mid, link = publish_carousel(uid, [raw(i) for i in post["images"]], post["caption"])
         else:
