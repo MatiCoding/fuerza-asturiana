@@ -216,11 +216,12 @@
     "id": "historia_investidura_1412",
     "type": "story",
     "story_image": "images/historia_investidura_1412.jpg",
-    "published": null,
+    "published": "2026-12-14T13:00:36Z",
     "review": "aprobado",
     "propuesta_hora": "14:00 (13:00 UTC)",
     "scheduled_at": "2026-12-14T13:00:00Z",
-    "nota": "Aprobado por Mateo 14 dic"
+    "nota": "Aprobado por Mateo 14 dic",
+    "story_id": "18020718479750834"
   },
   {
     "id": "carrusel_pallabres_1412",
