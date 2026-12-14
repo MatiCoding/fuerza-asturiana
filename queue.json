@@ -217,8 +217,10 @@
     "type": "story",
     "story_image": "images/historia_investidura_1412.jpg",
     "published": null,
-    "review": "pendiente",
-    "propuesta_hora": "14:00 (13:00 UTC)"
+    "review": "aprobado",
+    "propuesta_hora": "14:00 (13:00 UTC)",
+    "scheduled_at": "2026-12-14T13:00:00Z",
+    "nota": "Aprobado por Mateo 14 dic"
   },
   {
     "id": "carrusel_pallabres_1412",
