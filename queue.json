@@ -250,8 +250,10 @@
     "type": "story",
     "story_image": "images/historia_encuesta_1512.jpg",
     "published": null,
-    "review": "pendiente",
-    "propuesta_hora": "9:00 (8:00 UTC)"
+    "review": "aprobado",
+    "propuesta_hora": "9:00 (8:00 UTC)",
+    "scheduled_at": "2026-12-15T09:31:00Z",
+    "nota": "Aprobado por Mateo 15 dic (a las 10:30, se publica al momento)"
   },
   {
     "id": "carrusel_cifres_1512",
@@ -267,7 +269,9 @@
     "story_image": "images/historia_cif_1512.jpg",
     "caption": "🔢 ASTURIES EN 4 CIFRES 💙💛\n\n78 conceyos, el primer parque nacional d'España (1918, Montaña de Cuadonga), el prerrománicu Patrimoniu Mundial (1985) y la cultura sidrera Patrimoniu Inmaterial de la Humanidá (2024). Asturies merez que la defiendas.\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 Asturias en 4 cifras: 78 concejos, el primer parque nacional de España (1918), el prerrománico Patrimonio Mundial (1985) y la cultura sidrera Patrimonio Inmaterial de la Humanidad (2024). Afíliate a Fuerza Asturiana en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias",
     "published": null,
-    "review": "pendiente",
-    "propuesta_hora": "20:45 (19:45 UTC)"
+    "review": "aprobado",
+    "propuesta_hora": "20:45 (19:45 UTC)",
+    "scheduled_at": "2026-12-15T19:45:00Z",
+    "nota": "Aprobado por Mateo 15 dic"
   }
 ]
