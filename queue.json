@@ -249,11 +249,12 @@
     "id": "historia_encuesta_1512",
     "type": "story",
     "story_image": "images/historia_encuesta_1512.jpg",
-    "published": null,
+    "published": "2026-12-15T12:52:43Z",
     "review": "aprobado",
     "propuesta_hora": "9:00 (8:00 UTC)",
     "scheduled_at": "2026-12-15T09:31:00Z",
-    "nota": "Aprobado por Mateo 15 dic (a las 10:30, se publica al momento)"
+    "nota": "Aprobado por Mateo 15 dic (a las 10:30, se publica al momento)",
+    "story_id": "18200559109394737"
   },
   {
     "id": "carrusel_cifres_1512",
