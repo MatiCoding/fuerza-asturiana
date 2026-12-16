@@ -274,5 +274,30 @@
     "propuesta_hora": "20:45 (19:45 UTC)",
     "scheduled_at": "2026-12-15T19:45:00Z",
     "nota": "Aprobado por Mateo 15 dic"
+  },
+  {
+    "id": "historia_plenu_1612",
+    "type": "story",
+    "story_image": "images/historia_plenu_1612.jpg",
+    "published": null,
+    "review": "pendiente",
+    "propuesta_hora": "14:00 (13:00 UTC)"
+  },
+  {
+    "id": "carrusel_tradiciones_1612",
+    "type": "carousel",
+    "images": [
+      "images/trad_1612_0_portada.jpg",
+      "images/trad_1612_1_horru.jpg",
+      "images/trad_1612_2_gaita.jpg",
+      "images/trad_1612_3_madrenes.jpg",
+      "images/trad_1612_4_pote.jpg",
+      "images/trad_1612_5_afiliate.jpg"
+    ],
+    "story_image": "images/historia_trad_1612.jpg",
+    "caption": "🏛️ 4 TRADICIONES QUE NOS FAEN ASTURIANOS 💙💛\n\nL'hórreu, la gaita, les madreñes y la fabada: cuatro tradiciones que tienes en casa, na romería y na mesa. ¿Cuála ye la to favorita? Cuéntanoslo nos comentarios 👇\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 4 tradiciones que nos hacen asturianos: el hórreo, la gaita, las madreñas y la fabada. ¿Cuál es tu favorita? Cuéntanoslo en los comentarios. Afíliate a Fuerza Asturiana en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #Tradiciones",
+    "published": null,
+    "review": "pendiente",
+    "propuesta_hora": "20:45 (19:45 UTC)"
   }
 ]
