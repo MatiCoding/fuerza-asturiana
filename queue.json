@@ -1,311 +1,336 @@
 [
-  {
-    "id": "01_presentacion",
-    "image": "images/01_presentacion.jpg",
-    "caption": "Nace Fuerza Asturiana 💙💛\n\nEl 8 de diciembre de 2026 un grupo de vecinos de Castrillón, Las Regueras, Taramundi y Colunga decidimos dar un paso al frente en Civoria. Somos un partido de centroderecha progresista y autonomista, con los pies en la tierra y la mirada en los concejos.\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturias",
-    "published": "2026-12-13T12:32:06Z",
-    "media_id": "18116348516461229",
-    "review": null,
-    "nota": "Borrar a mano en Instagram (pidiólo Mateo); sustituyida por 01_presentacion_v2"
-  },
-  {
-    "id": "01_presentacion_v2",
-    "image": "images/01_presentacion_v2.jpg",
-    "caption": "Naz Fuerza Asturiana 💙💛\n\nEl 8 d'avientu de 2026 un grupu de vecinos de Castrillón, Les Regueres y Taramundi decidimos dar un pasu al frente en Civoria. Somos un partíu de centroderecha progresista y autonomista, colos pies na tierra y la mirada nos conceyos.\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\nNace Fuerza Asturiana 💙💛\n\nEl 8 de diciembre de 2026 un grupo de vecinos de Castrillón, Las Regueras y Taramundi decidimos dar un paso al frente en Civoria. Somos un partido de centroderecha progresista y autonomista, con los pies en la tierra y la mirada en los concejos.\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
-    "published": "2026-12-13T12:45:10Z",
-    "review": "aprobado",
-    "story": true,
-    "story_image": "images/historia_01_presentacion_v2.jpg",
-    "media_id": "18344729365272191",
-    "permalink": "https://www.instagram.com/p/Dg46J5QFA4Q/",
-    "story_id": "18120344690026328"
-  },
-  {
-    "id": "02_pilares_v2",
-    "image": "images/02_pilares_v2.jpg",
-    "caption": "Tres pilares, un oxetivu: qu'Asturies siga viva.\n\n🏠 Vivienda: que la mocedá pueda quedar nel so conceyu.\n🌾 Mundu rural: servicios y futuru pa cada pueblu.\n🎉 Tradiciones: la nuesa llingua, les nueses fiestes, la nuesa manera de ser.\n\n¿Cuál t'importa más? Lleémoste nos comentarios 👇\n\n— En castellano —\n\nTres pilares, un objetivo: que Asturias siga viva.\n\n🏠 Vivienda: que los jóvenes puedan quedarse en su concejo.\n🌾 Mundo rural: servicios y futuro para cada pueblo.\n🎉 Tradiciones: nuestra lengua, nuestras fiestas, nuestra forma de ser.\n\n¿Cuál te importa más? Te leemos en comentarios 👇\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
-    "published": "2026-12-13T12:45:41Z",
-    "review": "aprobado",
-    "story": true,
-    "story_image": "images/historia_02_pilares_v2.jpg",
-    "media_id": "18057225887739340",
-    "permalink": "https://www.instagram.com/p/Dg46OBhFFrd/",
-    "story_id": "17955909360052315"
-  },
-  {
-    "id": "04_lema_v2",
-    "image": "images/04_lema_v2.jpg",
-    "caption": "Nun ye un eslogan, ye una manera de facer política (anque seya nun xuegu 😉).\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\nNo es un eslogan, es una forma de hacer política (aunque sea en un juego 😉).\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
-    "published": null,
-    "review": "sustituido por carrusel",
-    "story": true,
-    "story_image": "images/historia_04_lema_v2.jpg"
-  },
-  {
-    "id": "05_cifres_v2",
-    "image": "images/05_cifres_v2.jpg",
-    "caption": "La nuesa primer selmana en Civoria:\n\n👥 4 afiliaos\n🏛️ 3 alcaldíes\n🗳️ 1 grupu n'oposición\n📅 Fundaos el 8 d'avientu\n\nY esto namás qu'entamó. Gracies a toos los que confiáis en FA.\n\n— En castellano —\n\nNuestra primera semana en Civoria:\n\n👥 4 afiliados\n🏛️ 3 alcaldías\n🗳️ 1 grupo en la oposición\n📅 Fundados el 8 de diciembre\n\nY esto no ha hecho más que empezar. Gracias a todos los que confiáis en FA.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
-    "published": null,
-    "review": "sustituido por carrusel",
-    "story": true,
-    "story_image": "images/historia_05_cifres_v2.jpg"
-  },
-  {
-    "id": "carrusel_presentacion",
-    "type": "carousel",
-    "images": [
-      "images/01_presentacion_v2.jpg",
-      "images/02_pilares_v2.jpg",
-      "images/04_lema_v2.jpg",
-      "images/05_cifres_v2.jpg"
-    ],
-    "caption": "Naz Fuerza Asturiana 💙💛\n\nEl 8 d'avientu de 2026 un grupu de vecinos de Castrillón, Les Regueres y Taramundi decidimos dar un pasu al frente en Civoria. Somos un partíu de centroderecha progresista y autonomista, colos pies na tierra y la mirada nos conceyos.\n\n🏠 Vivienda, pa que la mocedá pueda quedar nel so conceyu.\n🌾 Mundu rural, con servicios y futuru pa cada pueblu.\n🎉 Tradiciones: la nuesa llingua, les nueses fiestes, la nuesa manera de ser.\n\nNa primer selmana: 4 afiliaos, 3 alcaldíes y 1 grupu n'oposición. Y esto namás qu'entamó.\n\nToo por Asturies, too pola xente. 👉 Esliza pa ver más\n\n— En castellano —\n\nNace Fuerza Asturiana 💙💛\n\nEl 8 de diciembre de 2026 un grupo de vecinos de Castrillón, Las Regueras y Taramundi decidimos dar un paso al frente en Civoria. Somos un partido de centroderecha progresista y autonomista, con los pies en la tierra y la mirada en los concejos.\n\n🏠 Vivienda, para que los jóvenes puedan quedarse en su concejo.\n🌾 Mundo rural, con servicios y futuro para cada pueblo.\n🎉 Tradiciones: nuestra lengua, nuestras fiestas, nuestra forma de ser.\n\nEn la primera semana: 4 afiliados, 3 alcaldías y 1 grupo en la oposición. Y esto no ha hecho más que empezar.\n\nTodo por Asturias, todo por la gente. 👉 Desliza para ver más\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
-    "story_image": "images/historia_01_presentacion_v2.jpg",
-    "published": "2026-12-13T12:49:21Z",
-    "review": "aprobado",
-    "media_id": "18138382345667695",
-    "permalink": "https://www.instagram.com/p/Dg46o98m23N/",
-    "story_id": "17921573364264410"
-  },
-  {
-    "id": "historia_dia_democracia",
-    "type": "story",
-    "story_image": "images/historia_dia_democracia.jpg",
-    "published": "2026-12-13T12:53:24Z",
-    "review": "aprobado",
-    "story_id": "18137297188893961"
-  },
-  {
-    "id": "historia_resultados_2100",
-    "type": "story",
-    "story_image": "images/historia_resultados_2100.jpg",
-    "published": "2026-12-13T12:59:45Z",
-    "review": "aprobado",
-    "story_id": "18122477446991404"
-  },
-  {
-    "id": "historia_afiliate_1312",
-    "type": "story",
-    "story_image": "images/historia_afiliate_1312.jpg",
-    "published": "2026-12-13T13:10:20Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T13:10:00Z",
-    "story_id": "18233055490338381"
-  },
-  {
-    "id": "post_afiliate_1312",
-    "image": "images/post_afiliate_1312.jpg",
-    "caption": "Asturies necesita xente como tú 💙💛\n\n🏠 Vivienda: que la mocedá pueda quedar nel so conceyu.\n🌾 Mundu rural: servicios y futuru pa cada pueblu.\n🎉 Tradiciones: la nuesa llingua, les nueses fiestes y la nuesa cultura.\n\nAfíliate en Civoria @civoria.es: entra en Fuerza Asturiana y primi «Unirse al partido».\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\nAsturias necesita gente como tú 💙💛\n\n🏠 Vivienda: que los jóvenes puedan quedarse en su concejo.\n🌾 Mundo rural: servicios y futuro para cada pueblo.\n🎉 Tradiciones: nuestra lengua, nuestras fiestas y nuestra cultura.\n\nAfíliate en Civoria @civoria.es: entra en Fuerza Asturiana y pulsa «Unirse al partido».\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies",
-    "story_image": "images/historia_post_afiliate_1312.jpg",
-    "published": "2026-12-13T19:30:43Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T19:30:00Z",
-    "media_id": "18118548904864925",
-    "permalink": "https://www.instagram.com/p/Dg5okralM-p/",
-    "story_id": "18094750262308213"
-  },
-  {
-    "id": "historia_res_1312_regueres",
-    "type": "story",
-    "story_image": "images/historia_res_1312_regueres.jpg",
-    "published": "2026-12-13T20:08:26Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T20:08:00Z",
-    "story_id": "18119459492137757"
-  },
-  {
-    "id": "historia_res_1312_castrillon",
-    "type": "story",
-    "story_image": "images/historia_res_1312_castrillon.jpg",
-    "published": "2026-12-13T20:25:49Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T20:25:00Z",
-    "story_id": "18141570364785657"
-  },
-  {
-    "id": "historia_res_1312_taramundi",
-    "type": "story",
-    "story_image": "images/historia_res_1312_taramundi.jpg",
-    "published": "2026-12-13T20:40:56Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T20:40:00Z",
-    "story_id": "18115734560132762"
-  },
-  {
-    "id": "historia_gracies_1312",
-    "type": "story",
-    "story_image": "images/historia_gracies_1312.jpg",
-    "published": "2026-12-13T21:00:36Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T21:00:00Z",
-    "story_id": "17947898595373323"
-  },
-  {
-    "id": "carrusel_resultados_1312",
-    "type": "carousel",
-    "images": [
-      "images/res_1312_mapa.jpg",
-      "images/res_1312_castrillon.jpg",
-      "images/res_1312_regueres.jpg",
-      "images/res_1312_taramundi.jpg"
-    ],
-    "caption": "3 alcaldíes pa Fuerza Asturiana 💙💛\n\n🏛️ Castrillón: primer fuerza, 7 de 21 conceyales.\n🏛️ Les Regueres: mayoría absoluta, 5 de 9.\n🏛️ Taramundi: alcaldía, 3 de 7.\n\nGracies a toos los que confiastis en nós. Esto namás qu'entamó: afíliate en @civoria.es y primi «Unirse al partido».\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\n3 alcaldías para Fuerza Asturiana 💙💛\n\n🏛️ Castrillón: primera fuerza, 7 de 21 concejales.\n🏛️ Las Regueras: mayoría absoluta, 5 de 9.\n🏛️ Taramundi: alcaldía, 3 de 7.\n\nGracias a todos los que confiasteis en nosotros. Esto no ha hecho más que empezar: afíliate en @civoria.es y pulsa «Unirse al partido».\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies",
-    "story_image": "images/historia_res_1312_mapa.jpg",
-    "published": "2026-12-13T21:11:09Z",
-    "review": "aprobado",
-    "scheduled_at": "2026-12-13T21:10:00Z",
-    "media_id": "18183246502448050",
-    "permalink": "https://www.instagram.com/p/Dg50ERCDwt-/",
-    "story_id": "18046030256849315"
-  },
-  {
-    "id": "fondos_20261217_0_portada",
-    "type": "story",
-    "story_image": "images/fondos_20261217_0_portada.jpg",
-    "published": null,
-    "review": "aprobado",
-    "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
-    "scheduled_at": "2026-12-17T11:00:00Z"
-  },
-  {
-    "id": "fondos_20261217_1",
-    "type": "story",
-    "story_image": "images/fondos_20261217_1.jpg",
-    "published": null,
-    "review": "aprobado",
-    "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
-    "scheduled_at": "2026-12-17T11:01:00Z"
-  },
-  {
-    "id": "fondos_20261217_2",
-    "type": "story",
-    "story_image": "images/fondos_20261217_2.jpg",
-    "published": null,
-    "review": "aprobado",
-    "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
-    "scheduled_at": "2026-12-17T11:02:00Z"
-  },
-  {
-    "id": "fondos_20261217_3",
-    "type": "story",
-    "story_image": "images/fondos_20261217_3.jpg",
-    "published": null,
-    "review": "aprobado",
-    "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
-    "scheduled_at": "2026-12-17T11:03:00Z"
-  },
-  {
-    "id": "fondos_20261217_4",
-    "type": "story",
-    "story_image": "images/fondos_20261217_4.jpg",
-    "published": null,
-    "review": "aprobado",
-    "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
-    "scheduled_at": "2026-12-17T11:04:00Z"
-  },
-  {
-    "id": "fondos_20261217_5",
-    "type": "story",
-    "story_image": "images/fondos_20261217_5.jpg",
-    "published": null,
-    "review": "aprobado",
-    "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
-    "scheduled_at": "2026-12-17T11:05:00Z"
-  },
-  {
-    "id": "historia_investidura_1412",
-    "type": "story",
-    "story_image": "images/historia_investidura_1412.jpg",
-    "published": "2026-12-14T13:00:36Z",
-    "review": "aprobado",
-    "propuesta_hora": "14:00 (13:00 UTC)",
-    "scheduled_at": "2026-12-14T13:00:00Z",
-    "nota": "Aprobado por Mateo 14 dic",
-    "story_id": "18020718479750834"
-  },
-  {
-    "id": "carrusel_pallabres_1412",
-    "type": "carousel",
-    "images": [
-      "images/pal_1412_0_portada.jpg",
-      "images/pal_1412_1_orbayu.jpg",
-      "images/pal_1412_2_prestar.jpg",
-      "images/pal_1412_3_andecha.jpg",
-      "images/pal_1412_4_chigre.jpg",
-      "images/pal_1412_5_afiliate.jpg"
-    ],
-    "story_image": "images/historia_pal_1412.jpg",
-    "caption": "🗣️ 4 PALLABRES D'ASTURIES QUE TIENES QUE CONOCER\n\n🌧️ Orbayu: lluvia fina y menuda que nun para.\n❤️ Prestar: gustar muncho daqué. ¡Préstame Asturies!\n🤝 Andecha: trabayu en comuña de los vecinos p'ayudase.\n🍏 Chigre: el bar o la sidrería de toa la vida.\n\nLa nuesa llingua tamién ye tradición. N'FA defendemos la vivienda, el mundu rural y les tradiciones. Xúnite a Fuerza Asturiana en Civoria: primi «Unirse al partido». ¿Cuála ye la to pallabra favorita? 👇\n\n🇪🇸 4 palabras asturianas que tienes que conocer: orbayu (llovizna fina), prestar (gustar mucho), andecha (trabajo vecinal en común) y chigre (el bar o la sidrería de toda la vida). Nuestra lengua también es tradición. En FA defendemos la vivienda, el mundo rural y las tradiciones. Únete a Fuerza Asturiana en @civoria.es pulsando «Unirse al partido». ¿Cuál es tu favorita?\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #LlinguaAsturiana",
-    "published": "2026-12-14T15:01:29Z",
-    "review": "aprobado",
-    "propuesta_hora": "16:00 (pidiólo Mateo)",
-    "scheduled_at": "2026-12-14T15:00:00Z",
-    "nota": "Mateo 14 dic: «súbelo a las cuatro de la tarde»",
-    "media_id": "17880393078582574",
-    "permalink": "https://www.instagram.com/p/Dg7ujvOjqKd/",
-    "story_id": "18121378706093547"
-  },
-  {
-    "id": "historia_encuesta_1512",
-    "type": "story",
-    "story_image": "images/historia_encuesta_1512.jpg",
-    "published": "2026-12-15T12:52:43Z",
-    "review": "aprobado",
-    "propuesta_hora": "9:00 (8:00 UTC)",
-    "scheduled_at": "2026-12-15T09:31:00Z",
-    "nota": "Aprobado por Mateo 15 dic (a las 10:30, se publica al momento)",
-    "story_id": "18200559109394737"
-  },
-  {
-    "id": "carrusel_cifres_1512",
-    "type": "carousel",
-    "images": [
-      "images/cif_1512_0_portada.jpg",
-      "images/cif_1512_1.jpg",
-      "images/cif_1512_2.jpg",
-      "images/cif_1512_3.jpg",
-      "images/cif_1512_4.jpg",
-      "images/cif_1512_5_afiliate.jpg"
-    ],
-    "story_image": "images/historia_cif_1512.jpg",
-    "caption": "🔢 ASTURIES EN 4 CIFRES 💙💛\n\n78 conceyos, el primer parque nacional d'España (1918, Montaña de Cuadonga), el prerrománicu Patrimoniu Mundial (1985) y la cultura sidrera Patrimoniu Inmaterial de la Humanidá (2024). Asturies merez que la defiendas.\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 Asturias en 4 cifras: 78 concejos, el primer parque nacional de España (1918), el prerrománico Patrimonio Mundial (1985) y la cultura sidrera Patrimonio Inmaterial de la Humanidad (2024). Afíliate a Fuerza Asturiana en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias",
-    "published": null,
-    "review": "aprobado",
-    "propuesta_hora": "20:45 (19:45 UTC)",
-    "scheduled_at": "2026-12-15T19:45:00Z",
-    "nota": "Aprobado por Mateo 15 dic"
-  },
-  {
-    "id": "historia_plenu_1612",
-    "type": "story",
-    "story_image": "images/historia_plenu_1612.jpg",
-    "published": null,
-    "review": "pendiente",
-    "propuesta_hora": "14:00 (13:00 UTC)"
-  },
-  {
-    "id": "carrusel_tradiciones_1612",
-    "type": "carousel",
-    "images": [
-      "images/trad_1612_0_portada.jpg",
-      "images/trad_1612_1_horru.jpg",
-      "images/trad_1612_2_gaita.jpg",
-      "images/trad_1612_3_madrenes.jpg",
-      "images/trad_1612_4_pote.jpg",
-      "images/trad_1612_5_afiliate.jpg"
-    ],
-    "story_image": "images/historia_trad_1612.jpg",
-    "caption": "🏛️ 4 TRADICIONES QUE NOS FAEN ASTURIANOS 💙💛\n\nL'hórreu, la gaita, les madreñes y la fabada: cuatro tradiciones que tienes en casa, na romería y na mesa. ¿Cuála ye la to favorita? Cuéntanoslo nos comentarios 👇\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 4 tradiciones que nos hacen asturianos: el hórreo, la gaita, las madreñas y la fabada. ¿Cuál es tu favorita? Cuéntanoslo en los comentarios. Afíliate a Fuerza Asturiana en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #Tradiciones",
-    "published": null,
-    "review": "pendiente",
-    "propuesta_hora": "20:45 (19:45 UTC) del xueves 17 dic (nun se revisó el 16)"
-  },
-  {
-    "id": "historia_encuesta_1712",
-    "type": "story",
-    "story_image": "images/historia_encuesta_1712.jpg",
-    "published": null,
-    "review": "pendiente",
-    "propuesta_hora": "14:00 (13:00 UTC)"
-  }
+ {
+  "id": "01_presentacion",
+  "image": "images/01_presentacion.jpg",
+  "caption": "Nace Fuerza Asturiana 💙💛\n\nEl 8 de diciembre de 2026 un grupo de vecinos de Castrillón, Las Regueras, Taramundi y Colunga decidimos dar un paso al frente en Civoria. Somos un partido de centroderecha progresista y autonomista, con los pies en la tierra y la mirada en los concejos.\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturias",
+  "published": "2026-12-13T12:32:06Z",
+  "media_id": "18116348516461229",
+  "review": null,
+  "nota": "Borrar a mano en Instagram (pidiólo Mateo); sustituyida por 01_presentacion_v2"
+ },
+ {
+  "id": "01_presentacion_v2",
+  "image": "images/01_presentacion_v2.jpg",
+  "caption": "Naz Fuerza Asturiana 💙💛\n\nEl 8 d'avientu de 2026 un grupu de vecinos de Castrillón, Les Regueres y Taramundi decidimos dar un pasu al frente en Civoria. Somos un partíu de centroderecha progresista y autonomista, colos pies na tierra y la mirada nos conceyos.\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\nNace Fuerza Asturiana 💙💛\n\nEl 8 de diciembre de 2026 un grupo de vecinos de Castrillón, Las Regueras y Taramundi decidimos dar un paso al frente en Civoria. Somos un partido de centroderecha progresista y autonomista, con los pies en la tierra y la mirada en los concejos.\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
+  "published": "2026-12-13T12:45:10Z",
+  "review": "aprobado",
+  "story": true,
+  "story_image": "images/historia_01_presentacion_v2.jpg",
+  "media_id": "18344729365272191",
+  "permalink": "https://www.instagram.com/p/Dg46J5QFA4Q/",
+  "story_id": "18120344690026328"
+ },
+ {
+  "id": "02_pilares_v2",
+  "image": "images/02_pilares_v2.jpg",
+  "caption": "Tres pilares, un oxetivu: qu'Asturies siga viva.\n\n🏠 Vivienda: que la mocedá pueda quedar nel so conceyu.\n🌾 Mundu rural: servicios y futuru pa cada pueblu.\n🎉 Tradiciones: la nuesa llingua, les nueses fiestes, la nuesa manera de ser.\n\n¿Cuál t'importa más? Lleémoste nos comentarios 👇\n\n— En castellano —\n\nTres pilares, un objetivo: que Asturias siga viva.\n\n🏠 Vivienda: que los jóvenes puedan quedarse en su concejo.\n🌾 Mundo rural: servicios y futuro para cada pueblo.\n🎉 Tradiciones: nuestra lengua, nuestras fiestas, nuestra forma de ser.\n\n¿Cuál te importa más? Te leemos en comentarios 👇\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
+  "published": "2026-12-13T12:45:41Z",
+  "review": "aprobado",
+  "story": true,
+  "story_image": "images/historia_02_pilares_v2.jpg",
+  "media_id": "18057225887739340",
+  "permalink": "https://www.instagram.com/p/Dg46OBhFFrd/",
+  "story_id": "17955909360052315"
+ },
+ {
+  "id": "04_lema_v2",
+  "image": "images/04_lema_v2.jpg",
+  "caption": "Nun ye un eslogan, ye una manera de facer política (anque seya nun xuegu 😉).\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\nNo es un eslogan, es una forma de hacer política (aunque sea en un juego 😉).\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
+  "published": null,
+  "review": "sustituido por carrusel",
+  "story": true,
+  "story_image": "images/historia_04_lema_v2.jpg"
+ },
+ {
+  "id": "05_cifres_v2",
+  "image": "images/05_cifres_v2.jpg",
+  "caption": "La nuesa primer selmana en Civoria:\n\n👥 4 afiliaos\n🏛️ 3 alcaldíes\n🗳️ 1 grupu n'oposición\n📅 Fundaos el 8 d'avientu\n\nY esto namás qu'entamó. Gracies a toos los que confiáis en FA.\n\n— En castellano —\n\nNuestra primera semana en Civoria:\n\n👥 4 afiliados\n🏛️ 3 alcaldías\n🗳️ 1 grupo en la oposición\n📅 Fundados el 8 de diciembre\n\nY esto no ha hecho más que empezar. Gracias a todos los que confiáis en FA.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
+  "published": null,
+  "review": "sustituido por carrusel",
+  "story": true,
+  "story_image": "images/historia_05_cifres_v2.jpg"
+ },
+ {
+  "id": "carrusel_presentacion",
+  "type": "carousel",
+  "images": [
+   "images/01_presentacion_v2.jpg",
+   "images/02_pilares_v2.jpg",
+   "images/04_lema_v2.jpg",
+   "images/05_cifres_v2.jpg"
+  ],
+  "caption": "Naz Fuerza Asturiana 💙💛\n\nEl 8 d'avientu de 2026 un grupu de vecinos de Castrillón, Les Regueres y Taramundi decidimos dar un pasu al frente en Civoria. Somos un partíu de centroderecha progresista y autonomista, colos pies na tierra y la mirada nos conceyos.\n\n🏠 Vivienda, pa que la mocedá pueda quedar nel so conceyu.\n🌾 Mundu rural, con servicios y futuru pa cada pueblu.\n🎉 Tradiciones: la nuesa llingua, les nueses fiestes, la nuesa manera de ser.\n\nNa primer selmana: 4 afiliaos, 3 alcaldíes y 1 grupu n'oposición. Y esto namás qu'entamó.\n\nToo por Asturies, too pola xente. 👉 Esliza pa ver más\n\n— En castellano —\n\nNace Fuerza Asturiana 💙💛\n\nEl 8 de diciembre de 2026 un grupo de vecinos de Castrillón, Las Regueras y Taramundi decidimos dar un paso al frente en Civoria. Somos un partido de centroderecha progresista y autonomista, con los pies en la tierra y la mirada en los concejos.\n\n🏠 Vivienda, para que los jóvenes puedan quedarse en su concejo.\n🌾 Mundo rural, con servicios y futuro para cada pueblo.\n🎉 Tradiciones: nuestra lengua, nuestras fiestas, nuestra forma de ser.\n\nEn la primera semana: 4 afiliados, 3 alcaldías y 1 grupo en la oposición. Y esto no ha hecho más que empezar.\n\nTodo por Asturias, todo por la gente. 👉 Desliza para ver más\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #OficialidáYá",
+  "story_image": "images/historia_01_presentacion_v2.jpg",
+  "published": "2026-12-13T12:49:21Z",
+  "review": "aprobado",
+  "media_id": "18138382345667695",
+  "permalink": "https://www.instagram.com/p/Dg46o98m23N/",
+  "story_id": "17921573364264410"
+ },
+ {
+  "id": "historia_dia_democracia",
+  "type": "story",
+  "story_image": "images/historia_dia_democracia.jpg",
+  "published": "2026-12-13T12:53:24Z",
+  "review": "aprobado",
+  "story_id": "18137297188893961"
+ },
+ {
+  "id": "historia_resultados_2100",
+  "type": "story",
+  "story_image": "images/historia_resultados_2100.jpg",
+  "published": "2026-12-13T12:59:45Z",
+  "review": "aprobado",
+  "story_id": "18122477446991404"
+ },
+ {
+  "id": "historia_afiliate_1312",
+  "type": "story",
+  "story_image": "images/historia_afiliate_1312.jpg",
+  "published": "2026-12-13T13:10:20Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T13:10:00Z",
+  "story_id": "18233055490338381"
+ },
+ {
+  "id": "post_afiliate_1312",
+  "image": "images/post_afiliate_1312.jpg",
+  "caption": "Asturies necesita xente como tú 💙💛\n\n🏠 Vivienda: que la mocedá pueda quedar nel so conceyu.\n🌾 Mundu rural: servicios y futuru pa cada pueblu.\n🎉 Tradiciones: la nuesa llingua, les nueses fiestes y la nuesa cultura.\n\nAfíliate en Civoria @civoria.es: entra en Fuerza Asturiana y primi «Unirse al partido».\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\nAsturias necesita gente como tú 💙💛\n\n🏠 Vivienda: que los jóvenes puedan quedarse en su concejo.\n🌾 Mundo rural: servicios y futuro para cada pueblo.\n🎉 Tradiciones: nuestra lengua, nuestras fiestas y nuestra cultura.\n\nAfíliate en Civoria @civoria.es: entra en Fuerza Asturiana y pulsa «Unirse al partido».\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies",
+  "story_image": "images/historia_post_afiliate_1312.jpg",
+  "published": "2026-12-13T19:30:43Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T19:30:00Z",
+  "media_id": "18118548904864925",
+  "permalink": "https://www.instagram.com/p/Dg5okralM-p/",
+  "story_id": "18094750262308213"
+ },
+ {
+  "id": "historia_res_1312_regueres",
+  "type": "story",
+  "story_image": "images/historia_res_1312_regueres.jpg",
+  "published": "2026-12-13T20:08:26Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T20:08:00Z",
+  "story_id": "18119459492137757"
+ },
+ {
+  "id": "historia_res_1312_castrillon",
+  "type": "story",
+  "story_image": "images/historia_res_1312_castrillon.jpg",
+  "published": "2026-12-13T20:25:49Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T20:25:00Z",
+  "story_id": "18141570364785657"
+ },
+ {
+  "id": "historia_res_1312_taramundi",
+  "type": "story",
+  "story_image": "images/historia_res_1312_taramundi.jpg",
+  "published": "2026-12-13T20:40:56Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T20:40:00Z",
+  "story_id": "18115734560132762"
+ },
+ {
+  "id": "historia_gracies_1312",
+  "type": "story",
+  "story_image": "images/historia_gracies_1312.jpg",
+  "published": "2026-12-13T21:00:36Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T21:00:00Z",
+  "story_id": "17947898595373323"
+ },
+ {
+  "id": "carrusel_resultados_1312",
+  "type": "carousel",
+  "images": [
+   "images/res_1312_mapa.jpg",
+   "images/res_1312_castrillon.jpg",
+   "images/res_1312_regueres.jpg",
+   "images/res_1312_taramundi.jpg"
+  ],
+  "caption": "3 alcaldíes pa Fuerza Asturiana 💙💛\n\n🏛️ Castrillón: primer fuerza, 7 de 21 conceyales.\n🏛️ Les Regueres: mayoría absoluta, 5 de 9.\n🏛️ Taramundi: alcaldía, 3 de 7.\n\nGracies a toos los que confiastis en nós. Esto namás qu'entamó: afíliate en @civoria.es y primi «Unirse al partido».\n\nToo por Asturies, too pola xente.\n\n— En castellano —\n\n3 alcaldías para Fuerza Asturiana 💙💛\n\n🏛️ Castrillón: primera fuerza, 7 de 21 concejales.\n🏛️ Las Regueras: mayoría absoluta, 5 de 9.\n🏛️ Taramundi: alcaldía, 3 de 7.\n\nGracias a todos los que confiasteis en nosotros. Esto no ha hecho más que empezar: afíliate en @civoria.es y pulsa «Unirse al partido».\n\nTodo por Asturias, todo por la gente.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies",
+  "story_image": "images/historia_res_1312_mapa.jpg",
+  "published": "2026-12-13T21:11:09Z",
+  "review": "aprobado",
+  "scheduled_at": "2026-12-13T21:10:00Z",
+  "media_id": "18183246502448050",
+  "permalink": "https://www.instagram.com/p/Dg50ERCDwt-/",
+  "story_id": "18046030256849315"
+ },
+ {
+  "id": "fondos_20261217_0_portada",
+  "type": "story",
+  "story_image": "images/fondos_20261217_0_portada.jpg",
+  "published": null,
+  "review": "aprobado",
+  "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
+  "scheduled_at": "2026-12-17T11:00:00Z"
+ },
+ {
+  "id": "fondos_20261217_1",
+  "type": "story",
+  "story_image": "images/fondos_20261217_1.jpg",
+  "published": null,
+  "review": "aprobado",
+  "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
+  "scheduled_at": "2026-12-17T11:01:00Z"
+ },
+ {
+  "id": "fondos_20261217_2",
+  "type": "story",
+  "story_image": "images/fondos_20261217_2.jpg",
+  "published": null,
+  "review": "aprobado",
+  "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
+  "scheduled_at": "2026-12-17T11:02:00Z"
+ },
+ {
+  "id": "fondos_20261217_3",
+  "type": "story",
+  "story_image": "images/fondos_20261217_3.jpg",
+  "published": null,
+  "review": "aprobado",
+  "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
+  "scheduled_at": "2026-12-17T11:03:00Z"
+ },
+ {
+  "id": "fondos_20261217_4",
+  "type": "story",
+  "story_image": "images/fondos_20261217_4.jpg",
+  "published": null,
+  "review": "aprobado",
+  "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
+  "scheduled_at": "2026-12-17T11:04:00Z"
+ },
+ {
+  "id": "fondos_20261217_5",
+  "type": "story",
+  "story_image": "images/fondos_20261217_5.jpg",
+  "published": null,
+  "review": "aprobado",
+  "nota": "Xueves de fondos de pantalla; aprobado por Mateo 13 dic",
+  "scheduled_at": "2026-12-17T11:05:00Z"
+ },
+ {
+  "id": "historia_investidura_1412",
+  "type": "story",
+  "story_image": "images/historia_investidura_1412.jpg",
+  "published": "2026-12-14T13:00:36Z",
+  "review": "aprobado",
+  "propuesta_hora": "14:00 (13:00 UTC)",
+  "scheduled_at": "2026-12-14T13:00:00Z",
+  "nota": "Aprobado por Mateo 14 dic",
+  "story_id": "18020718479750834"
+ },
+ {
+  "id": "carrusel_pallabres_1412",
+  "type": "carousel",
+  "images": [
+   "images/pal_1412_0_portada.jpg",
+   "images/pal_1412_1_orbayu.jpg",
+   "images/pal_1412_2_prestar.jpg",
+   "images/pal_1412_3_andecha.jpg",
+   "images/pal_1412_4_chigre.jpg",
+   "images/pal_1412_5_afiliate.jpg"
+  ],
+  "story_image": "images/historia_pal_1412.jpg",
+  "caption": "🗣️ 4 PALLABRES D'ASTURIES QUE TIENES QUE CONOCER\n\n🌧️ Orbayu: lluvia fina y menuda que nun para.\n❤️ Prestar: gustar muncho daqué. ¡Préstame Asturies!\n🤝 Andecha: trabayu en comuña de los vecinos p'ayudase.\n🍏 Chigre: el bar o la sidrería de toa la vida.\n\nLa nuesa llingua tamién ye tradición. N'FA defendemos la vivienda, el mundu rural y les tradiciones. Xúnite a Fuerza Asturiana en Civoria: primi «Unirse al partido». ¿Cuála ye la to pallabra favorita? 👇\n\n🇪🇸 4 palabras asturianas que tienes que conocer: orbayu (llovizna fina), prestar (gustar mucho), andecha (trabajo vecinal en común) y chigre (el bar o la sidrería de toda la vida). Nuestra lengua también es tradición. En FA defendemos la vivienda, el mundo rural y las tradiciones. Únete a Fuerza Asturiana en @civoria.es pulsando «Unirse al partido». ¿Cuál es tu favorita?\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #LlinguaAsturiana",
+  "published": "2026-12-14T15:01:29Z",
+  "review": "aprobado",
+  "propuesta_hora": "16:00 (pidiólo Mateo)",
+  "scheduled_at": "2026-12-14T15:00:00Z",
+  "nota": "Mateo 14 dic: «súbelo a las cuatro de la tarde»",
+  "media_id": "17880393078582574",
+  "permalink": "https://www.instagram.com/p/Dg7ujvOjqKd/",
+  "story_id": "18121378706093547"
+ },
+ {
+  "id": "historia_encuesta_1512",
+  "type": "story",
+  "story_image": "images/historia_encuesta_1512.jpg",
+  "published": "2026-12-15T12:52:43Z",
+  "review": "aprobado",
+  "propuesta_hora": "9:00 (8:00 UTC)",
+  "scheduled_at": "2026-12-15T09:31:00Z",
+  "nota": "Aprobado por Mateo 15 dic (a las 10:30, se publica al momento)",
+  "story_id": "18200559109394737"
+ },
+ {
+  "id": "carrusel_cifres_1512",
+  "type": "carousel",
+  "images": [
+   "images/cif_1512_0_portada.jpg",
+   "images/cif_1512_1.jpg",
+   "images/cif_1512_2.jpg",
+   "images/cif_1512_3.jpg",
+   "images/cif_1512_4.jpg",
+   "images/cif_1512_5_afiliate.jpg"
+  ],
+  "story_image": "images/historia_cif_1512.jpg",
+  "caption": "🔢 ASTURIES EN 4 CIFRES 💙💛\n\n78 conceyos, el primer parque nacional d'España (1918, Montaña de Cuadonga), el prerrománicu Patrimoniu Mundial (1985) y la cultura sidrera Patrimoniu Inmaterial de la Humanidá (2024). Asturies merez que la defiendas.\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 Asturias en 4 cifras: 78 concejos, el primer parque nacional de España (1918), el prerrománico Patrimonio Mundial (1985) y la cultura sidrera Patrimonio Inmaterial de la Humanidad (2024). Afíliate a Fuerza Asturiana en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias",
+  "published": null,
+  "review": "aprobado",
+  "propuesta_hora": "20:45 (19:45 UTC)",
+  "scheduled_at": "2026-12-15T19:45:00Z",
+  "nota": "Aprobado por Mateo 15 dic"
+ },
+ {
+  "id": "historia_plenu_1612",
+  "type": "story",
+  "story_image": "images/historia_plenu_1612.jpg",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "14:00 (13:00 UTC)"
+ },
+ {
+  "id": "carrusel_tradiciones_1612",
+  "type": "carousel",
+  "images": [
+   "images/trad_1612_0_portada.jpg",
+   "images/trad_1612_1_horru.jpg",
+   "images/trad_1612_2_gaita.jpg",
+   "images/trad_1612_3_madrenes.jpg",
+   "images/trad_1612_4_pote.jpg",
+   "images/trad_1612_5_afiliate.jpg"
+  ],
+  "story_image": "images/historia_trad_1612.jpg",
+  "caption": "🏛️ 4 TRADICIONES QUE NOS FAEN ASTURIANOS 💙💛\n\nL'hórreu, la gaita, les madreñes y la fabada: cuatro tradiciones que tienes en casa, na romería y na mesa. ¿Cuála ye la to favorita? Cuéntanoslo nos comentarios 👇\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 4 tradiciones que nos hacen asturianos: el hórreo, la gaita, las madreñas y la fabada. ¿Cuál es tu favorita? Cuéntanoslo en los comentarios. Afíliate a Fuerza Asturiana en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #Tradiciones",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "20:45 (19:45 UTC) del xueves 17 dic (nun se revisó el 16)"
+ },
+ {
+  "id": "historia_encuesta_1712",
+  "type": "story",
+  "story_image": "images/historia_encuesta_1712.jpg",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "14:00 (13:00 UTC)"
+ },
+ {
+  "id": "historia_sabadu_1812",
+  "type": "story",
+  "story_image": "images/historia_sabadu_1812.jpg",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "14:00 (13:00 UTC)"
+ },
+ {
+  "id": "carrusel_iviernu_1812",
+  "type": "carousel",
+  "images": [
+   "images/ivi_1812_0_portada.jpg",
+   "images/ivi_1812_1_neve.jpg",
+   "images/ivi_1812_2_xelada.jpg",
+   "images/ivi_1812_3_borrina.jpg",
+   "images/ivi_1812_4_llume.jpg",
+   "images/ivi_1812_5_afiliate.jpg"
+  ],
+  "story_image": "images/historia_ivi_1812.jpg",
+  "caption": "❄️ PALLABRES D'IVIERNU 💙💛\n\nÑeve, xelada, borrina y llume: cuatro pallabres asturianes pa pasar l'iviernu como se merez. ¿Cuála dices tu más? Fuera fai fríu, pero dientro de Fuerza Asturiana hai sitiu.\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 Palabras de invierno: ñeve (nieve), xelada (helada), borrina (niebla) y llume (lumbre). ¿Cuál usas más? Fuera hace frío, pero en Fuerza Asturiana hay sitio. Afíliate en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #LlinguaAsturiana",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "20:45 (19:45 UTC)"
+ }
 ]
