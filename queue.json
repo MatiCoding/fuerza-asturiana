@@ -332,5 +332,37 @@
   "published": null,
   "review": "pendiente",
   "propuesta_hora": "20:45 (19:45 UTC)"
+ },
+ {
+  "id": "historia_guei_1912",
+  "type": "story",
+  "story_image": "images/historia_guei_1912.jpg",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "14:00 (13:00 UTC)"
+ },
+ {
+  "id": "carrusel_conceyos_1912",
+  "type": "carousel",
+  "images": [
+   "images/con_1912_0_portada.jpg",
+   "images/con_1912_1_castrillon.jpg",
+   "images/con_1912_2_regueras.jpg",
+   "images/con_1912_3_taramundi.jpg",
+   "images/con_1912_4_afiliate.jpg"
+  ],
+  "story_image": "images/historia_con_1912.jpg",
+  "caption": "🗺️ 3 CONCEYOS, UN PROYEUTU 💙💛\n\nCastrillón, Les Regueres y Taramundi: la mar, el valle del Nora y la raya col occidente. Tres conceyos con alcaldía de Fuerza Asturiana y una mesma idea: too por Asturies, too pola xente. Esta nueche entama la campaña y queremos que'l cuartu conceyu seya'l tuyu.\n\n👉 Afíliate a Fuerza Asturiana en @civoria.es: 🏠 vivienda, 🌄 mundu rural y 🏛️ tradiciones. Pulsa «Unirse al partido».\n\n—\n🇪🇸 3 concejos, un proyecto: Castrillón, Las Regueras y Taramundi tienen alcaldía de Fuerza Asturiana. Esta noche empieza la campaña y queremos que el cuarto concejo sea el tuyo. Afíliate en Civoria: vivienda, mundo rural y tradiciones.\n\n🎮 Partíu ficticiu del xuegu en llinia Civoria. / Partido ficticio del juego online Civoria.\n#FuerzaAsturiana #Civoria #Asturies #Asturias #Castrillón #LesRegueres #Taramundi",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "20:45 (19:45 UTC)"
+ },
+ {
+  "id": "historia_campana_1912",
+  "type": "story",
+  "story_image": "images/historia_campana_1912.jpg",
+  "published": null,
+  "review": "pendiente",
+  "propuesta_hora": "23:59 (22:59 UTC)"
  }
 ]
